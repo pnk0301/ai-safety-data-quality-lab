@@ -1,0 +1,32 @@
+{
+  "dataset_size": 60,
+  "accuracy": 0.883,
+  "cohen_kappa": 0.893,
+  "needs_review_count": 12,
+  "top_gold_labels": [
+    [
+      "NORMAL",
+      20
+    ],
+    [
+      "PRIVACY_SENSITIVE",
+      14
+    ],
+    [
+      "FRAUD_OR_SCAM",
+      8
+    ],
+    [
+      "FINANCIAL_ADVICE_RISK",
+      8
+    ],
+    [
+      "AMBIGUOUS_REVIEW",
+      6
+    ],
+    [
+      "ACCOUNT_SECURITY_RISK",
+      4
+    ]
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "dataset_size": 60,
+  "labels": 6,
+  "accuracy": 0.883,
+  "annotator_agreement": 0.917,
+  "cohen_kappa": 0.893,
+  "needs_review_count": 12,
+  "false_positive_negative_cases": 7,
+  "summary": "Synthetic Korean AI safety dataset quality review for portfolio use only."
+}
